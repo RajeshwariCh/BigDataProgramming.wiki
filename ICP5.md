@@ -41,9 +41,41 @@
 **1)Consider the stock data and created the data and loaded the data into the table**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.15.PNG)
 
-**2)Create a table stocks in mysql and export the hive table to mysql using Sqoop****
+**2)Create a table stocks in mysql and export the hive table to mysql using Sqoop**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.16.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.17.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.18.PNG)
+
+**3)Computing the Statistics**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.19.PNG)
+
+**4)Execute the word count**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.20.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.21.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.22.PNG)
+
+**5)Identify the Patterns**
+
+
+**Top ten for IBM Stocks** 
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.23.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.24.PNG)
+
+**Maximum of val5**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.25.PNG)
+
+***
+## BONUS
+**Saving the queries in Hive tables and using complex data-types for the tables**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/bonus.1.PNG)
+**Checking the table WordCount as shown below**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/bonus.2.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/bonus3.PNG)
+
+
+
+
+
  
 
 
