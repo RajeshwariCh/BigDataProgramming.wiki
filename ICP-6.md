@@ -48,13 +48,13 @@
 ***
 ### PART2 - BOOKS
 
-**Creating Instance directory and creating collection for books 
+**Creating Instance directory and creating collection for books** 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/p1.PNG)
 
-**Edit the documents tab with the raw file for Books csv as follows
+**Edit the documents tab with the raw file for Books csv as follows**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/p2.PNG)
 
-**Check if the values are correctly reflected
+**Check if the values are correctly reflected**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/p3.PNG)
 
 ***
