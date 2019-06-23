@@ -6,32 +6,45 @@
 ***
 ### `OBJECTIVE :HADOOP AND SQL TRANSFER TOOL-SCQOOP`
 ### PART.1
-1)We need to start our SQL server and check for the Databases which are available
+**1)We need to start our SQL server and check for the Databases which are available**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic1.PNG)
 
-2)We need to create our Database and create a Table in the database and add value into that Database
+**2)We need to create our Database and create a Table in the database and add value into that Database**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic2.PNG)
 
-3)Import the table into Hadoop using Scoop. 
+**3)Import the table into Hadoop using Scoop. **
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic4.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic5.PNG)
 
-4)Importing target directory to Scoop and Verify the imports
+**4)Importing target directory to Scoop and Verify the imports**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic6.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic7.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic8.PNG)
 
-5)Table created in mysql for exporting from Hadoop to sql
+**5)Table created in mysql for exporting from Hadoop to sql**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic9.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic10.PNG)
 
 ***
 ### PART 2
 
-1)Download the hql script and modify it according to your convenience and execute the hql script.
+**1)Download the hql script and modify it according to your convenience and execute the hql script.**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic%2011.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic%2012.PNG)
 
+**2)Exporting table to mysql employee through scoop and display the table**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic14.PNG)
+
+***
+### PART 3
+**1)Consider the stock data and created the data and loaded the data into the table**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.15.PNG)
+
+**2)Create a table stocks in mysql and export the hive table to mysql using Sqoop****
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.16.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.17.PNG)
+ 
 
 
 
