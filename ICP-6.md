@@ -39,6 +39,45 @@
 ### Query5
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/films/q1.5.PNG)
 
+### Bonus- Proximity Search
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/films/q1.5.PNG)
+
+### Bonus- Fuzzy Search
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/films/b.PNG)
+
 ***
 ### PART2 - BOOKS
+
+**Creating Instance directory and creating collection for books 
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/p1.PNG)
+
+**Edit the documents tab with the raw file for Books csv as follows
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/p2.PNG)
+
+**Check if the values are correctly reflected
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/p3.PNG)
+
+***
+### QUERY1
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/q1.PNG)
+
+### Query2
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/q2.PNG)
+
+### Query3
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/q3.PNG)
+
+### Query4
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/q4.PNG)
+
+### Query5
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/q5.PNG)
+
+### Query6
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/q6.PNG)
+
+### Query7
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/books/q7.PNG)
+
+
 
