@@ -4,7 +4,7 @@
 ## NAME : RAJESHWARI CHOLLETI
 ## CLASS ID : 05
 ***
-### `OBJECTIVE :HADOOP AND SQL TRANSFER TOOL-SCQOOP`
+### `OBJECTIVE :HADOOP AND SQL TRANSFER TOOL-SQOOP`
 ### PART.1
 **1)We need to start our SQL server and check for the Databases which are available**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic1.PNG)
