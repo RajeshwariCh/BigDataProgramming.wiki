@@ -26,5 +26,14 @@
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic9.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic10.PNG)
 
+***
+### PART 2
+
+1)Download the hql script and modify it according to your convenience and execute the hql script.
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic%2011.PNG)
+
+
+
+
 
 
