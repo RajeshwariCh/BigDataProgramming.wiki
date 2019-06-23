@@ -12,7 +12,7 @@
 **2)We need to create our Database and create a Table in the database and add value into that Database**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic2.PNG)
 
-**3)Import the table into Hadoop using Scoop. **
+**3)Import the table into Hadoop using Scoop.**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic4.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic5.PNG)
@@ -52,7 +52,6 @@
 **4)Execute the word count**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.20.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.21.PNG)
-![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP%205/pic3.22.PNG)
 
 **5)Identify the Patterns**
 
