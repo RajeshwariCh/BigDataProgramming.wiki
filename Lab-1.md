@@ -49,7 +49,7 @@ Here we are given an input which contains the list of friends for each user in f
 
 ***
 ### Question3
-** Run Hive and Solr commands on selected Data set**
+**Run Hive and Solr commands on selected Data set**
 
 ### HIVE
 **Here initially I created a table and loaded the CSV file into this table.I then run the queries on this table.I have used the Super_hero data set**
