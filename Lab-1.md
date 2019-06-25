@@ -53,33 +53,42 @@ Here we are given a set of documents and we need to calculate the number of occu
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/p1.PNG)
 
 **Query1**
+Query to find the Tiny Super Heroes who are having small height 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q1.PNG)
 
 **Query2**
+Super hero with Blond hair 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q2.PNG)
 
 **Query3**
+Publisher with highest movies
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q3.1.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q3.2.PNG)
 
 **Query4**
+Number of people in each race
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q4.1.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q4.2.PNG)
 
 **Query5**
+Order according to the alignment. 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q5.PNG)
 
 **Query6**
+Count of people with different type of White Skin
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q6.PNG)
 
 **Query7**
+Number of people with Black skin
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q7.PNG)
 
 **Query8**
+Number people according to EyeColor
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q8.1.PNG)
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q8.2.PNG)
 
 **Query9**
+Name and Gender details when the race is Human.
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q9.PNG)
 
 
