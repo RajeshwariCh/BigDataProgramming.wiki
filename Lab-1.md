@@ -105,7 +105,7 @@ Name and Gender details when the race is Human.
 ### Query3
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q3.PNG)
 
-###Query4
+### Query4
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q4.PNG)
 
 ### Query5
