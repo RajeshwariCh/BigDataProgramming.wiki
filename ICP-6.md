@@ -15,6 +15,10 @@
 
 ### PART1 - FILMS
 **We need to create collection and edit the schema**
+
+### Code
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q2/p1.PNG)
+
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP6/films/p1.PNG)
 
 **Open the solr from the Web-Browser**
