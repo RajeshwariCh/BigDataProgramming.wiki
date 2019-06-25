@@ -91,6 +91,41 @@ Number people according to EyeColor
 Name and Gender details when the race is Human.
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q9.PNG)
 
+***
+### SOLR
+
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/p1.PNG)
+
+### Query1
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q1.PNG)
+
+### Query2
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q2.PNG)
+
+### Query3
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q3.PNG)
+
+###Query4
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q4.PNG)
+
+### Query5
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q5.PNG)
+
+### Query6
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q6.PNG)
+
+### Query7
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q7.PNG)
+
+### Query8
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q8.PNG)
+
+### Query9
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q9.PNG)
+
+### Query10
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q4/Q10.PNG)
+
 
 
 
