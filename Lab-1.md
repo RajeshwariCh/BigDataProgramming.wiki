@@ -25,5 +25,66 @@ Here we are given an input which contains the list of friends for each user in f
 ***
 ### Question2:
 ** Counting and Summing**
+
+### Code
 Here we are given a set of documents and we need to calculate the number of occurence of the each term in this document.
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q2/p1.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q2/p2.PNG)
+
+
+### Jar
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q2/p6-jar.PNG)
+
+### Input File
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q2/p4-input.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q2/p5-input.PNG)
+
+### Output File
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q2/p3.PNG)
+
+***
+### Question3
+** Run Hive and Solr commands on selected Data set**
+
+### HIVE
+
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/p2.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/p3.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/p1.PNG)
+
+**Query1**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q1.PNG)
+
+**Query2**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q2.PNG)
+
+**Query3**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q3.1.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q3.2.PNG)
+
+**Query4**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q4.1.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q4.2.PNG)
+
+**Query5**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q5.PNG)
+
+**Query6**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q6.PNG)
+
+**Query7**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q7.PNG)
+
+**Query8**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q8.1.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q8.2.PNG)
+
+**Query9**
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab1/Q3/q9.PNG)
+
+
+
+
+
+
 
