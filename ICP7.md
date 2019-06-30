@@ -40,7 +40,7 @@
 
 **Courses Data**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP7/b3.PNG)
-![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP7/b3.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/ICP7/b4.PNG)
 
 **I have executed some queries on above Data Sets**
 
