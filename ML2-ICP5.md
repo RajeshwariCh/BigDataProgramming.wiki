@@ -12,7 +12,7 @@
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/op1.PNG)
 
 **Concatenate chunks into list & convert to DataFrame**
-![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/c1.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/c2.PNG)
 
 **Output**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/op2.PNG)
