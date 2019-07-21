@@ -27,12 +27,10 @@
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/c2.PNG)
 
 **Output DataFrame & Create vertices and Show some vertices and edges**
-![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/c3.PNG)
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/c2.PNG)
 
 **Output**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/op4.PNG)
-
-![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/op5.PNG)
 
 **In-Degree and Out-Degree**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/c3.PNG)
