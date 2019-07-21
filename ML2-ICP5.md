@@ -58,7 +58,7 @@ Output
 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/c3.PNG)
 
-Output:
+**Output:**
 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP5/op7.PNG)
 
