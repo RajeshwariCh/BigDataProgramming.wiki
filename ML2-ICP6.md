@@ -27,8 +27,9 @@
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP6/c4.PNG)
 ***
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP6/c5.PNG)
-
+***
 **Output**
+
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP6/2.PNG)
 ***
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP6/3.PNG)
