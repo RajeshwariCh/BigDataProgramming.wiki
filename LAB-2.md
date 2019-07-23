@@ -13,7 +13,6 @@
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/q1.2.PNG)
 
 **Output:**
-![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/op1.1.PNG)
 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/op1.2.PNG)
 
