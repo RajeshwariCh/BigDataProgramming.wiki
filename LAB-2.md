@@ -16,6 +16,8 @@
 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/op1.2.PNG)
 
+![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/fb.PNG)
+
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/op1.3.PNG)
 
 ***
