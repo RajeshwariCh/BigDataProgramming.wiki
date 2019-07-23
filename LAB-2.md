@@ -116,7 +116,7 @@
 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/q4.3.PNG)
 
-Output:
+**Output:**
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/op4.1.PNG)
 
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Lab2/op4.2.PNG)
