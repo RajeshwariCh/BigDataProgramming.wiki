@@ -46,7 +46,7 @@ Below is the code for Random Forest and the output
 
 **KMeans**
 
-Below is the code for KMeans and its output
+Below is the code for KMeans and its output. K is set to 2.
 ![](https://github.com/RajeshwariCh/BigDataProgramming/blob/master/Module2/SP7/K.PNG)
 
 **Output**
